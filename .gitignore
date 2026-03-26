@@ -1,0 +1,9 @@
+# Ignorer les données lourdes
+Train/
+Validation/
+Test/
+Source_Data/
+*.cache
+runs/detect/train* # Gardez seulement votre dossier final
+venv/
+.DS_Store
