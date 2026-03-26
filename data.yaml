@@ -1,0 +1,9 @@
+# Chemins absolus pour éviter les erreurs sur Windows
+path: 'C:/Users/REGI GROUP/Desktop/Dataset_Tp'
+train: Train/images
+val: Validation/images
+test: Test/images
+
+# Définition de la classe
+nc: 1
+names: ['visage']
