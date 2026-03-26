@@ -1,7 +1,3 @@
-streamlit
 ultralytics
-torch
-torchvision
-pillow
-pandas
-numpy
+streamlit
+opencv-python-headless
